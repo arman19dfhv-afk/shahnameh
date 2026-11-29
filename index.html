@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172c27">
+<title>دروازه‌ای به جهان شاهنامه</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--bg:#f6f0e4;--ink:#24332d;--green:#1e3930;--gold:#d6ad63;--red:#9b4639;--muted:#68756c;--paper:#fffaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+button{font:inherit;cursor:pointer}.hero{background:radial-gradient(circle at 80% 15%,#49614a 0,#1e3930 40%,#14251f 100%);color:#fff8e9;padding:30px 18px 42px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -95px;height:170px;background:var(--bg);border-radius:50%}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}.brand{font-weight:800;color:#f3d79e}.nav small{color:#d9ddcf}.hero-inner{max-width:1000px;margin:55px auto 35px;text-align:center;position:relative;z-index:1}.eyebrow{color:#e9c77f;letter-spacing:1px}.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1.35;margin:8px 0}.hero p{max-width:650px;margin:12px auto;color:#e8e6d8}.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}.btn{border:0;border-radius:999px;padding:10px 20px;background:var(--gold);color:#202b25;font-weight:700}.btn.outline{background:transparent;color:#fff8e9;border:1px solid #d6c59d}.hero-art{font-size:clamp(3rem,10vw,6rem);margin:15px auto 0;filter:drop-shadow(0 8px 10px #101b17)}
+.wrap{max-width:1100px;margin:auto;padding:18px}.section{padding:35px 0;scroll-margin-top:20px}.section h2{font-size:1.65rem;margin:0 0 8px;color:var(--green)}.lead{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.card{background:var(--paper);border:1px solid #e8dcc5;border-radius:18px;padding:18px;box-shadow:0 5px 18px #5b48200b}.card h3{margin:5px 0;color:#294438}.emoji{font-size:2rem}.tag{display:inline-block;background:#efe2c8;color:#725329;border-radius:30px;padding:2px 10px;font-size:.8rem}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tab{border:1px solid #d8c9ad;background:#fff9ed;border-radius:30px;padding:8px 14px;color:var(--ink)}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.story-detail{background:var(--paper);border-radius:18px;padding:20px;border-right:5px solid var(--gold);min-height:125px}.story-detail h3{margin-top:0}
+.factbox{background:#213c32;color:#fff8e9;border-radius:20px;padding:24px;text-align:center;min-height:190px;display:flex;flex-direction:column;justify-content:center}.factbox .fact{font-size:1.15rem;font-weight:600}.factbox small{color:#e6c987}.factbox button{align-self:center;margin-top:14px}
+.character{display:flex;gap:12px;align-items:flex-start}.character .emoji{background:#f1e5d0;border-radius:14px;padding:10px;min-width:62px;text-align:center}
+.video-card{display:flex;flex-direction:column}.video-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:13px;overflow:hidden;background:#172c27}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.source{font-size:.88rem;color:var(--muted);margin-top:auto;padding-top:8px}.source a{color:#78551e;font-weight:700}
+.quiz-option{display:block;width:100%;text-align:right;background:#fff9ed;border:1px solid #dfd1b8;border-radius:12px;padding:10px 13px;margin:8px 0}.quiz-option:hover{border-color:#a77c3e;background:#f7ecd8}
+footer{background:#172c27;color:#e8e2d3;text-align:center;padding:28px 15px;margin-top:35px}footer strong{color:#edcc8d}
+a{color:inherit}.hidden{display:none!important}
+@media(max-width:600px){.nav small{display:none}.hero-inner{margin-top:35px}.section{padding:25px 0}.wrap{padding:14px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <nav class="nav"><div class="brand">✦ دروازه‌ای به جهان شاهنامه</div><small>پروژه پژوهشی هفته پژوهش</small></nav>
+  <div class="hero-inner">
+    <div class="eyebrow">سفری به سرزمین اسطوره‌ها و پهلوانان</div>
+    <h1>شاهنامه؛ حماسهٔ جاودان</h1>
+    <p>با فردوسی، قهرمانان نامدار، داستان‌های شگفت‌انگیز و رازهای شاهنامه آشنا شو.</p>
+    <div class="hero-art">🦅 ⚔️ 🐎</div>
+    <div class="hero-actions">
+      <button class="btn" onclick="document.querySelector('#explore').scrollIntoView()">شروع گشت‌وگذار</button>
+      <button class="btn outline" onclick="showFact()">یک فکت تصادفی!</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<section class="section" id="explore">
+<h2>از کجا شروع کنیم؟</h2><p class="lead">یکی از بخش‌ها را انتخاب کن و وارد دنیای شاهنامه شو.</p>
+<div class="grid">
+<a class="card" href="#stories"><div class="emoji">📜</div><h3>داستان‌های شاهنامه</h3><p>از هفت‌خان رستم تا داستان‌های مشهور دیگر.</p><span class="tag">داستان‌خوانی</span></a>
+<a class="card" href="#ferdowsi"><div class="emoji">✍️</div><h3>فردوسی</h3><p>با زندگی و کوشش بزرگ‌ترین حماسه‌سرای ایران آشنا شو.</p><span class="tag">زندگی‌نامه</span></a>
+<a class="card" href="#book"><div class="emoji">📚</div><h3>خود شاهنامه</h3><p>ساختار، موضوع و اهمیت این اثر بزرگ را بشناس.</p><span class="tag">دانستنی‌ها</span></a>
+<a class="card" href="#people"><div class="emoji">🛡️</div><h3>شخصیت‌ها</h3><p>پهلوانان، پادشاهان و موجودات افسانه‌ای.</p><span class="tag">قهرمانان</span></a>
+<a class="card" href="#motion"><div class="emoji">🎬</div><h3>داستان‌های تصویری</h3><p>صحنه‌های متحرک ساده و روایت‌های کوتاه.</p><span class="tag">تماشایی</span></a>
+<a class="card" href="#facts"><div class="emoji">🤯</div><h3>فکت‌های باحال</h3><p>نکته‌هایی که شاید درباره شاهنامه نشنیده باشی!</p><span class="tag">می‌دونستی؟</span></a>
+<a class="card" href="#quiz"><div class="emoji">🧠</div><h3>آزمون شاهنامه</h3><p>دانسته‌هایت را به چالش بکش.</p><span class="tag">بازی دانستنی</span></a>
+</div>
+</section>
+
+<section class="section" id="ferdowsi">
+<h2>✍️ حکیم ابوالقاسم فردوسی</h2>
+<div class="card"><p>فردوسی، شاعر بزرگ ایرانی، در حدود سال ۳۲۹ هجری قمری در ناحیهٔ توس خراسان زاده شد. او بخش بزرگی از زندگی خود را صرف سرودن شاهنامه کرد؛ اثری که تاریخ اسطوره‌ای و پهلوانی ایران را در قالب شعر روایت می‌کند.</p><p>شاهنامه با نام فردوسی پیوندی ناگسستنی دارد و نقش مهمی در حفظ و گسترش زبان و ادب فارسی داشته است.</p><span class="tag">توس • خراسان • سدهٔ چهارم هجری</span></div>
+</section>
+
+<section class="section" id="book">
+<h2>📚 شاهنامه چیست؟</h2>
+<div class="grid">
+<div class="card"><h3>یک اثر حماسی</h3><p>شاهنامه منظومه‌ای بلند دربارهٔ اسطوره‌ها، پهلوانان و پادشاهان ایران است.</p></div>
+<div class="card"><h3>سه دورهٔ مهم</h3><p>داستان‌های شاهنامه معمولاً در سه دورهٔ اساطیری، پهلوانی و تاریخی بررسی می‌شوند.</p></div>
+<div class="card"><h3>فقط جنگ نیست!</h3><p>خرد، دادگری، وفاداری، عشق، دوستی و پیامدهای غرور از موضوع‌های مهم آن‌اند.</p></div>
+</div>
+</section>
+
+<section class="section" id="stories">
+<h2>📜 داستان‌خوانی شاهنامه</h2><p class="lead">روی نام هر داستان بزن تا خلاصه‌اش را بخوانی.</p>
+<div class="tabs" id="storyTabs"></div><div class="story-detail" id="storyDetail" aria-live="polite"></div>
+</section>
+
+<section class="section" id="people">
+<h2>🛡️ شخصیت‌های شاهنامه</h2>
+<div class="grid">
+<div class="card character"><div class="emoji">⚔️</div><div><h3>رستم</h3><p>پهلوان نامدار سیستان؛ قهرمانی نیرومند که در بسیاری از داستان‌ها از ایران دفاع می‌کند.</p></div></div>
+<div class="card character"><div class="emoji">🐎</div><div><h3>رخش</h3><p>اسب وفادار رستم که در سفرها و نبردها یاور اوست و در خان نخست نقشی مهم دارد.</p></div></div>
+<div class="card character"><div class="emoji">🦅</div><div><h3>سیمرغ</h3><p>پرنده‌ای شگفت‌انگیز و خردمند که از زال نگهداری می‌کند و در زمان نیاز به یاری او و خانواده‌اش می‌آید.</p></div></div>
+<div class="card character"><div class="emoji">👑</div><div><h3>سیاوش</h3><p>شاهزاده‌ای پاک‌دامن که داستان زندگی‌اش از بخش‌های اندوه‌بار و اثرگذار شاهنامه است.</p></div></div>
+<div class="card character"><div class="emoji">🗡️</div><div><h3>سهراب</h3><p>پهلوان جوانی که بی‌آنکه بداند، در میدان نبرد با پدرش رستم روبه‌رو می‌شود.</p></div></div>
+<div class="card character"><div class="emoji">🐍</div><div><h3>ضحاک</h3><p>پادشاهی ستمگر در روایت شاهنامه که با دو مار روی شانه‌هایش شناخته می‌شود.</p></div></div>
+<div class="card character"><div class="emoji">🏹</div><div><h3>آرش</h3><p>در روایت‌های مشهور ایرانی، آرش کمانگیر با پرتاب تیری دوربرد برای تعیین مرز جان خود را فدا می‌کند؛ این روایت در منابع و بازگویی‌های گوناگون آمده است.</p></div></div>
+<div class="card character"><div class="emoji">🌹</div><div><h3>زال و رودابه</h3><p>داستان عشق زال و رودابه از روایت‌های مشهور عاشقانه در شاهنامه است.</p></div></div>
+</div>
+</section>
+
+<section class="section" id="motion">
+<h2>🎬 سینمای شاهنامه؛ تماشای داستان‌ها</h2>
+<p class="lead">پویانمایی‌ها و آثار تصویری برگرفته از داستان‌های شاهنامه را انتخاب کن و تماشا کن. ویدئوها از کانال‌ها و منابع منتشرکنندهٔ اصلی نمایش داده می‌شوند.</p>
+<div class="grid">
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/z_UJ4MF3fzw" title="افسانه جمشید و نوروز" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>افسانه جمشید و نوروز</h3><p>روایتی تصویری از جمشید و پیوند او با جشن نوروز.</p><span class="tag">دورهٔ اساطیری</span><p class="source">منبع: Animation DNA Farsi · <a href="https://www.youtube.com/watch?v=z_UJ4MF3fzw" target="_blank" rel="noopener">تماشا در یوتیوب</a></p></div>
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/rg4cv56iJC4" title="افسانه زال و سیمرغ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>زال و سیمرغ</h3><p>از تولد زال و پرورش او در آشیانهٔ سیمرغ تا عشق زال و رودابه.</p><span class="tag">زال و سیمرغ</span><p class="source">منبع: Animation DNA Farsi · <a href="https://www.youtube.com/watch?v=rg4cv56iJC4" target="_blank" rel="noopener">تماشا در یوتیوب</a></p></div>
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/4ik9Wa0cYf8" title="هفت خان رستم قسمت اول" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>هفت‌خان رستم؛ قسمت اول</h3><p>چهار خان نخست؛ از نبرد رخش با شیر تا رویارویی با اژدها و جادوگر.</p><span class="tag">حماسهٔ پهلوانی</span><p class="source">منبع: Animation DNA Farsi · <a href="https://www.youtube.com/watch?v=4ik9Wa0cYf8" target="_blank" rel="noopener">تماشا در یوتیوب</a></p></div>
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/dkUPo8OjGME" title="رستم و سهراب قسمت اول" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>رستم و سهراب؛ قسمت اول</h3><p>آشنایی رستم و تهمینه و آغاز داستانی که به تولد سهراب می‌انجامد.</p><span class="tag">داستانی تراژیک</span><p class="source">منبع: Animation DNA Farsi · <a href="https://www.youtube.com/watch?v=dkUPo8OjGME" target="_blank" rel="noopener">تماشا در یوتیوب</a></p></div>
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/d5M88KiaLls" title="رستم و سهراب قسمت دوم" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>رستم و سهراب؛ قسمت دوم</h3><p>گردآفرید، رویارویی دو پهلوان و آغاز تراژدی بزرگ پدر و پسر.</p><span class="tag">ادامهٔ داستان</span><p class="source">منبع: Animation DNA Farsi · <a href="https://www.youtube.com/watch?v=d5M88KiaLls" target="_blank" rel="noopener">تماشا در یوتیوب</a></p></div>
+<div class="card video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/n_e9TkbvIn4" title="هفت خان رستم قسمت دوم" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>هفت‌خان رستم؛ قسمت دوم</h3><p>ادامهٔ سفر رستم از خان پنجم تا نبرد نهایی با دیو سپید.</p><span class="tag">پایان حماسه</span><p class="source">برای تماشای قسمت دوم، <a href="<a href="https://www.youtube.com/watch?v=n_e9TkbvIn4" target="_blank" rel="noopener">تماشا در یوتیوب</a> · منبع: Animation DNA Farsi</p></div>
+<div class="card"><div class="emoji">🎭</div><h3>افسانهٔ ماردوش</h3><p>مجموعه‌ای عروسکی در سه قسمت: «جام جهان‌بین»، «آژی‌دهاک» و «نبرد فریدون»؛ دربارهٔ ضحاک و قیام فریدون.</p><span class="tag">ضحاک و فریدون</span><p class="source">کارگردان: حسین مرادی‌زاده · <a href="https://azadi.art/کاوه-آهنگر-و-ضحاک-ماردوش" target="_blank" rel="noopener">مشاهده و دریافت از منبع معرفی اثر</a></p></div>
+<div class="card"><div class="emoji">⚔️</div><h3>رستم و اسفندیار</h3><p>معرفی یک انیمیشن سینمایی ایرانی دربارهٔ رویارویی دو پهلوان بزرگ شاهنامه.</p><span class="tag">نبرد پهلوانان</span><p class="source"><a href="https://tv2oon.niloblog.com/p/170" target="_blank" rel="noopener">اطلاعات اثر و معرفی داستان</a></p></div>
+</div>
+<p class="lead" style="margin-top:18px">برای دیدن آثار بیشتر، <a href="https://www.youtube.com/@AnimationDNAfarsi" target="_blank" rel="noopener">کانال Animation DNA Farsi</a> را ببین.</p>
+</section>
+
+<section class="section" id="facts">
+<h2>🤯 می‌دونستی؟ رازهای جالب شاهنامه</h2><p class="lead">هر بار دکمه را بزنی، یک فکت تازه می‌بینی.</p>
+<div class="factbox"><small>فکت شمارهٔ تصادفی</small><div class="fact" id="factText">شاهنامه فقط دربارهٔ جنگ و نبرد نیست؛ خرد، عدالت و وفاداری هم در آن جایگاه مهمی دارند.</div><button class="btn" onclick="showFact()">فکت بعدی ✨</button></div>
+</section>
+
+<section class="section" id="quiz">
+<h2>🧠 آزمون کوتاه شاهنامه</h2><p class="lead">پاسخ درست را انتخاب کن و امتیازت را ببین.</p>
+<div class="card" id="quizCard"><div id="question"></div><div id="answers"></div><div id="quizResult" aria-live="polite"></div><button class="btn hidden" id="nextQ" onclick="nextQuestion()">سؤال بعدی</button></div>
+</section>
+</main>
+<footer><strong>دروازه‌ای به جهان شاهنامه</strong><br>پروژه پژوهشی هفته پژوهش<br><small>با الهام از اثر جاودان حکیم ابوالقاسم فردوسی</small></footer>
+
+<script>
+const stories=[
+["هفت‌خان رستم","رستم برای رهایی کی‌کاووس و سپاه ایران راهی سفری دشوار می‌شود. در این سفر از هفت مرحلهٔ خطرناک می‌گذرد: نبرد رخش با شیر، گذر از بیابان، رویارویی با اژدها، فریب جادوگر، گذر از خان اولاد، نبرد با ارژنگ دیو و سرانجام شکست دیو سپید."],
+["زال و سیمرغ","زال با موهایی سپید به دنیا می‌آید و پدرش سام او را در کوه رها می‌کند. سیمرغ کودک را به آشیانه می‌برد و بزرگ می‌کند. بعدها سیمرغ در لحظه‌های دشوار به زال کمک می‌کند."],
+["رستم و سهراب","سهراب در جست‌وجوی پدرش رستم به میدان نبرد می‌آید، اما هیچ‌یک از آن دو در آغاز از هویت دیگری آگاه نیست. نبردشان به یکی از تلخ‌ترین تراژدی‌های شاهنامه تبدیل می‌شود."],
+["سیاوش","سیاوش شاهزاده‌ای درستکار است که پس از ماجراهایی دشوار و گذر از آزمونی بزرگ، به توران می‌رود. سرگذشت او با بی‌گناهی، پیمان‌شکنی و اندوه پیوند خورده است."],
+["ضحاک و کاوه آهنگر","ضحاک پادشاهی ستمگر است. کاوه آهنگر در برابر بیداد او می‌ایستد و مردم را به همراهی با فریدون فرامی‌خواند. قیام کاوه نمادی از ایستادگی در برابر ظلم است."],
+["بیژن و منیژه","بیژن، پهلوان ایرانی، در سرزمین توران گرفتار می‌شود. منیژه، دختر افراسیاب، به او دل می‌بندد و برای نجاتش تلاش می‌کند. این داستان از روایت‌های عاشقانهٔ شاهنامه است."]
+];
+const tabs=document.getElementById('storyTabs'),detail=document.getElementById('storyDetail');
+stories.forEach((s,i)=>{let b=document.createElement('button');b.className='tab'+(i===0?' active':'');b.textContent=s[0];b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');detail.innerHTML='<h3>'+s[0]+'</h3><p>'+s[1]+'</p>';};tabs.appendChild(b)});
+detail.innerHTML='<h3>'+stories[0][0]+'</h3><p>'+stories[0][1]+'</p>';
+const facts=[
+"شاهنامه نزدیک به ۵۰ هزار بیت دارد؛ شمار دقیق بیت‌ها در نسخه‌های مختلف یکسان نیست.",
+"فردوسی سرودن شاهنامه را در حدود سال ۳۷۰ یا ۳۷۱ هجری قمری آغاز کرد و تکمیل آن سال‌ها طول کشید.",
+"شاهنامه به سه دورهٔ اساطیری، پهلوانی و تاریخی تقسیم می‌شود.",
+"رخش در خان نخست، هنگامی که رستم خواب است، با شیر می‌جنگد.",
+"سیمرغ هم زال را پرورش می‌دهد و هم بعدها در ماجرای تولد رستم به او و رودابه کمک می‌کند.",
+"داستان رستم و سهراب نمونه‌ای مشهور از تراژدی در ادبیات فارسی است.",
+"شاهنامه فقط داستان پادشاهان نیست؛ پهلوانان، مردم عادی و حتی حیوانات در آن نقش مهم دارند.",
+"کاوه آهنگر پیش‌بند چرمی خود را بر سر نیزه می‌کند؛ این نشانه به درفش کاویانی پیوند می‌خورد.",
+"نام رخش در شاهنامه برای اسب ویژه و وفادار رستم به کار می‌رود.",
+"فردوسی از وزن متقارب برای سرودن شاهنامه استفاده کرده است؛ وزنی آهنگین که برای روایت حماسی مناسب است.",
+"داستان زال و رودابه یکی از عاشقانه‌های شناخته‌شدهٔ شاهنامه است.",
+"در شاهنامه، خرد و دادگری بارها به‌عنوان ویژگی‌های مهم فرمانروای خوب ستوده می‌شوند.",
+"هفت‌خان رستم هفت مرحلهٔ دشوار دارد، اما ترتیب و جزئیات آن در روایت‌های بازگویی‌شده گاهی خلاصه می‌شود.",
+"ضحاک در روایت شاهنامه با دو مار روی شانه‌هایش شناخته می‌شود.",
+"فردوسی در توس زاده شد و آرامگاه او نیز در توس، نزدیک مشهد امروزی قرار دارد.",
+"داستان بیژن و منیژه از روایت‌های عاشقانه و ماجراجویانهٔ شاهنامه است.",
+"در داستان هفت‌خان، رستم با راهنمایی و یاری اولاد به سوی جایگاه دیو سپید می‌رود.",
+"شاهنامه در حفظ واژگان و میراث ادبی فارسی نقشی بسیار مهم داشته است.",
+"سیمرغ در شاهنامه نماد دانایی، یاری و نیرویی فراتر از انسان است.",
+"در داستان سیاوش، گذر از آتش آزمونی برای آشکار شدن بی‌گناهی اوست."
+];
+let last=-1;function showFact(){let n;do{n=Math.floor(Math.random()*facts.length)}while(n===last);last=n;document.getElementById('factText').textContent=facts[n];document.querySelector('#facts').scrollIntoView({behavior:'smooth'})}
+const qs=[
+["رخش در خان نخست با چه موجودی می‌جنگد؟",["شیر","اژدها","دیو سپید"],0],
+["چه کسی زال را در کودکی پرورش داد؟",["سیمرغ","رستم","کاوه"],0],
+["پدر سهراب چه کسی است؟",["رستم","زال","فریدون"],0],
+["کاوه آهنگر در برابر چه کسی قیام می‌کند؟",["ضحاک","افراسیاب","کی‌کاووس"],0],
+["شاهنامه اثر کدام شاعر است؟",["فردوسی","حافظ","سعدی"],0]
+];let qi=0,score=0,answered=false;
+function renderQ(){answered=false;document.getElementById('quizResult').textContent='';document.getElementById('nextQ').classList.add('hidden');let q=qs[qi];document.getElementById('question').innerHTML='<h3>سؤال '+(qi+1)+' از '+qs.length+'</h3><p>'+q[0]+'</p>';let a=document.getElementById('answers');a.innerHTML='';q[1].forEach((v,i)=>{let b=document.createElement('button');b.className='quiz-option';b.textContent=v;b.onclick=()=>choose(i);a.appendChild(b)})}
+function choose(i){if(answered)return;answered=true;let ok=i===qs[qi][2];if(ok)score++;document.getElementById('quizResult').textContent=ok?'آفرین! پاسخ درست بود 🌟':'این بار درست نبود؛ پاسخ درست: '+qs[qi][1][qs[qi][2]];document.getElementById('nextQ').classList.remove('hidden');document.querySelectorAll('.quiz-option').forEach(b=>b.disabled=true)}
+function nextQuestion(){qi++;if(qi>=qs.length){document.getElementById('question').innerHTML='<h3>آزمون تمام شد!</h3><p>امتیاز تو: '+score+' از '+qs.length+'</p>';document.getElementById('answers').innerHTML='';document.getElementById('quizResult').textContent='برای تلاش دوباره صفحه را تازه‌سازی کن.';document.getElementById('nextQ').classList.add('hidden');}else renderQ()}
+renderQ();
+</script>
+</body></html>
